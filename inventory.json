@@ -1,0 +1,38 @@
+[
+    {
+        "product_id": "P001",
+        "product_name": "Keyboard",
+        "price": 750.0,
+        "stock": 3
+    },
+    {
+        "product_id": "P002",
+        "product_name": "Mouse",
+        "price": 450.0,
+        "stock": 0
+    },
+    {
+        "product_id": "P003",
+        "product_name": "Monitor",
+        "price": 5500.0,
+        "stock": 8
+    },
+    {
+        "product_id": "P004",
+        "product_name": "Headset",
+        "price": 1200.0,
+        "stock": 10
+    },
+    {
+        "product_id": "P005",
+        "product_name": "Webcam",
+        "price": 1500.0,
+        "stock": 5
+    },
+    {
+        "product_id": "P006",
+        "product_name": "USB Cable",
+        "price": 150.0,
+        "stock": 30
+    }
+]
