@@ -3,13 +3,13 @@
         "product_id": "P001",
         "product_name": "Keyboard",
         "price": 750.0,
-        "stock": 3
+        "stock": 15
     },
     {
         "product_id": "P002",
         "product_name": "Mouse",
         "price": 450.0,
-        "stock": 0
+        "stock": 20
     },
     {
         "product_id": "P003",
